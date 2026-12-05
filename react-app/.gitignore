@@ -4,3 +4,6 @@ dev-dist
 *.tsbuildinfo
 *.local
 .DS_Store
+
+# Build leftovers (fleet standard gitignore)
+vite.config.*.timestamp-*
